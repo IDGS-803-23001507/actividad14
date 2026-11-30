@@ -5,12 +5,12 @@ app = FastAPI()
 @app.get("/")
 def inicio():
     return {
-        "mensaje": "API actualizada y ejecutándose en Docker",
-        "version": "2.0"
+        "mensaje": "API ejecutándose en Docker",
+        "version": "1.0"
     }
 
 @app.get("/saludo")
 def saludo():
     return {
-        "mensaje": "Hola, esta es la segunda API funcionando correctamente"
+        "mensaje": "Hola, API funcionando correctamente"
     }
