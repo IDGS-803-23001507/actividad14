@@ -35,4 +35,3 @@ jobs:
 
       - name: Verificar despliegue
         run: kubectl rollout status deployment/tienda-api -n staging --timeout=120s
-EOF
